@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { Loader2 } from 'lucide-react';
 import { InputField } from './InputField';
 import { PasswordField } from './PasswordField';
-import { SocialLoginButton } from './SocialLoginButton';
 
 interface LoginCardProps {
   onLoginSubmit: (email: string, password: string, remember: boolean) => void;
@@ -152,18 +151,7 @@ export const LoginCard: React.FC<LoginCardProps> = ({
         </button>
       </form>
 
-      {/* Divider */}
-      <div className="relative flex items-center justify-center my-6">
-        <div className="absolute inset-0 flex items-center">
-          <div className="w-full border-t border-zinc-800/80" />
-        </div>
-        <div className="relative px-3 bg-[#0a0a0d] text-[11px] font-mono text-zinc-500 uppercase tracking-wider">
-          or continue with
-        </div>
-      </div>
 
-      {/* Google Login Button */}
-      <SocialLoginButton onClick={onGoogleLogin} disabled={isLoading} />
 
       {/* Sign Up Link Footer */}
       <div className="mt-7 text-center text-xs sm:text-sm text-zinc-400 font-normal">
